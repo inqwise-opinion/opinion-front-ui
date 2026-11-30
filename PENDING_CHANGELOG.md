@@ -4,8 +4,8 @@ This file accumulates changes that will be included in the next release.
 It is automatically maintained by the Changeset Accumulator workflow.
 
 ## 📊 Summary
-- **Total Commits**: 363
-- **Last Updated**: 2026-11-23 by alex-inqwise
+- **Total Commits**: 365
+- **Last Updated**: 2026-11-30 by alex-inqwise
 - **Next Release**: TBD
 
 ---
@@ -2637,4 +2637,14 @@ It is automatically maintained by the Changeset Accumulator workflow.
 
 - deps(deps-dev): bump @testing-library/jest-dom from 7.0.1 to 8.0.0 ([ccca17a8a6d635570f1ee87f66309a1bd05f7e66](https://github.com/inqwise-opinion/opinion-front-ui/commit/ccca17a8a6d635570f1ee87f66309a1bd05f7e66)) - _dependabot[bot]_
 - Merge pull request #301 from inqwise-opinion/dependabot/npm_and_yarn/testing-library/jest-dom-8.0.0 ([b0eb3918b64584004956751c52d1bf386899e287](https://github.com/inqwise-opinion/opinion-front-ui/commit/b0eb3918b64584004956751c52d1bf386899e287)) - _Alex Misyuk_
+
+
+---
+**Push on 2026-11-30 by alex-inqwise**
+
+
+### 📦 Changes
+
+- deps(deps-dev): bump oxlint from 1.94.0 to 1.95.0 ([4eea8823a9fb6ddc7fa4a45c26c10836c9a5fb9e](https://github.com/inqwise-opinion/opinion-front-ui/commit/4eea8823a9fb6ddc7fa4a45c26c10836c9a5fb9e)) - _dependabot[bot]_
+- Merge pull request #305 from inqwise-opinion/dependabot/npm_and_yarn/oxlint-1.95.0 ([dbd4c958a8b93ef4e16801c4498e91c31ab44c6f](https://github.com/inqwise-opinion/opinion-front-ui/commit/dbd4c958a8b93ef4e16801c4498e91c31ab44c6f)) - _Alex Misyuk_
 
