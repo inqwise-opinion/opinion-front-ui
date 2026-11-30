@@ -4,7 +4,7 @@ This file accumulates changes that will be included in the next release.
 It is automatically maintained by the Changeset Accumulator workflow.
 
 ## 📊 Summary
-- **Total Commits**: 367
+- **Total Commits**: 369
 - **Last Updated**: 2026-11-30 by alex-inqwise
 - **Next Release**: TBD
 
@@ -2657,4 +2657,14 @@ It is automatically maintained by the Changeset Accumulator workflow.
 
 - deps(deps-dev): bump @types/react from 19.3.0 to 19.3.3 ([8a943437ed284e44d2ae83c05ff859a1f892ea5b](https://github.com/inqwise-opinion/opinion-front-ui/commit/8a943437ed284e44d2ae83c05ff859a1f892ea5b)) - _dependabot[bot]_
 - Merge pull request #304 from inqwise-opinion/dependabot/npm_and_yarn/types/react-19.3.3 ([770b26307cb7d0f4d5e7803bafc95dde437f67d7](https://github.com/inqwise-opinion/opinion-front-ui/commit/770b26307cb7d0f4d5e7803bafc95dde437f67d7)) - _Alex Misyuk_
+
+
+---
+**Push on 2026-11-30 by alex-inqwise**
+
+
+### 📦 Changes
+
+- deps(deps-dev): bump vite from 8.3.8 to 8.4.0 ([eee03440802f01be7ea7c2e21a1a4f8db340e358](https://github.com/inqwise-opinion/opinion-front-ui/commit/eee03440802f01be7ea7c2e21a1a4f8db340e358)) - _dependabot[bot]_
+- Merge pull request #302 from inqwise-opinion/dependabot/npm_and_yarn/vite-8.4.0 ([1b6511b515dae0bd0e1d27ffc59de488e9a9bc8d](https://github.com/inqwise-opinion/opinion-front-ui/commit/1b6511b515dae0bd0e1d27ffc59de488e9a9bc8d)) - _Alex Misyuk_
 
