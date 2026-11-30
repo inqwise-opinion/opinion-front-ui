@@ -4,7 +4,7 @@ This file accumulates changes that will be included in the next release.
 It is automatically maintained by the Changeset Accumulator workflow.
 
 ## 📊 Summary
-- **Total Commits**: 365
+- **Total Commits**: 367
 - **Last Updated**: 2026-11-30 by alex-inqwise
 - **Next Release**: TBD
 
@@ -2647,4 +2647,14 @@ It is automatically maintained by the Changeset Accumulator workflow.
 
 - deps(deps-dev): bump oxlint from 1.94.0 to 1.95.0 ([4eea8823a9fb6ddc7fa4a45c26c10836c9a5fb9e](https://github.com/inqwise-opinion/opinion-front-ui/commit/4eea8823a9fb6ddc7fa4a45c26c10836c9a5fb9e)) - _dependabot[bot]_
 - Merge pull request #305 from inqwise-opinion/dependabot/npm_and_yarn/oxlint-1.95.0 ([dbd4c958a8b93ef4e16801c4498e91c31ab44c6f](https://github.com/inqwise-opinion/opinion-front-ui/commit/dbd4c958a8b93ef4e16801c4498e91c31ab44c6f)) - _Alex Misyuk_
+
+
+---
+**Push on 2026-11-30 by alex-inqwise**
+
+
+### 📦 Changes
+
+- deps(deps-dev): bump @types/react from 19.3.0 to 19.3.3 ([8a943437ed284e44d2ae83c05ff859a1f892ea5b](https://github.com/inqwise-opinion/opinion-front-ui/commit/8a943437ed284e44d2ae83c05ff859a1f892ea5b)) - _dependabot[bot]_
+- Merge pull request #304 from inqwise-opinion/dependabot/npm_and_yarn/types/react-19.3.3 ([770b26307cb7d0f4d5e7803bafc95dde437f67d7](https://github.com/inqwise-opinion/opinion-front-ui/commit/770b26307cb7d0f4d5e7803bafc95dde437f67d7)) - _Alex Misyuk_
 
