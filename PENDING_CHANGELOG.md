@@ -4,7 +4,7 @@ This file accumulates changes that will be included in the next release.
 It is automatically maintained by the Changeset Accumulator workflow.
 
 ## 📊 Summary
-- **Total Commits**: 373
+- **Total Commits**: 375
 - **Last Updated**: 2026-12-07 by alex-inqwise
 - **Next Release**: TBD
 
@@ -2687,4 +2687,14 @@ It is automatically maintained by the Changeset Accumulator workflow.
 
 - deps(deps-dev): bump vite from 8.4.0 to 8.4.1 ([59aed8683793937fdd2ed4f1fc00753951719df0](https://github.com/inqwise-opinion/opinion-front-ui/commit/59aed8683793937fdd2ed4f1fc00753951719df0)) - _dependabot[bot]_
 - Merge pull request #307 from inqwise-opinion/dependabot/npm_and_yarn/vite-8.4.1 ([2fffb221846f84f60a10bf0d72ee21b415f0ad82](https://github.com/inqwise-opinion/opinion-front-ui/commit/2fffb221846f84f60a10bf0d72ee21b415f0ad82)) - _Alex Misyuk_
+
+
+---
+**Push on 2026-12-07 by alex-inqwise**
+
+
+### 📦 Changes
+
+- deps(deps-dev): bump oxlint from 1.95.0 to 1.96.0 ([15813fdd7a3aa31a6cae155cd2765a99869eb3e1](https://github.com/inqwise-opinion/opinion-front-ui/commit/15813fdd7a3aa31a6cae155cd2765a99869eb3e1)) - _dependabot[bot]_
+- Merge pull request #308 from inqwise-opinion/dependabot/npm_and_yarn/oxlint-1.96.0 ([5fcf05a135f469272aa29afe23ef8e033c9d57a1](https://github.com/inqwise-opinion/opinion-front-ui/commit/5fcf05a135f469272aa29afe23ef8e033c9d57a1)) - _Alex Misyuk_
 
