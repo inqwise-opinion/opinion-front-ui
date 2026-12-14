@@ -4,7 +4,7 @@ This file accumulates changes that will be included in the next release.
 It is automatically maintained by the Changeset Accumulator workflow.
 
 ## 📊 Summary
-- **Total Commits**: 379
+- **Total Commits**: 381
 - **Last Updated**: 2026-12-14 by alex-inqwise
 - **Next Release**: TBD
 
@@ -2717,4 +2717,14 @@ It is automatically maintained by the Changeset Accumulator workflow.
 
 - deps(deps-dev): bump @swc/core from 1.16.22 to 1.16.30 ([2ecd04cbdc5914f7361aa91aa263869ca6e90a7b](https://github.com/inqwise-opinion/opinion-front-ui/commit/2ecd04cbdc5914f7361aa91aa263869ca6e90a7b)) - _dependabot[bot]_
 - Merge pull request #312 from inqwise-opinion/dependabot/npm_and_yarn/swc/core-1.16.30 ([a043e9ce7572ae9c881cb394ea8dade00d4ebd09](https://github.com/inqwise-opinion/opinion-front-ui/commit/a043e9ce7572ae9c881cb394ea8dade00d4ebd09)) - _Alex Misyuk_
+
+
+---
+**Push on 2026-12-14 by alex-inqwise**
+
+
+### 📦 Changes
+
+- deps(deps-dev): bump vite from 8.4.1 to 8.4.2 ([1bec67b7934c3ff41432bdf52eac8c5f3b03b7e0](https://github.com/inqwise-opinion/opinion-front-ui/commit/1bec67b7934c3ff41432bdf52eac8c5f3b03b7e0)) - _dependabot[bot]_
+- Merge pull request #311 from inqwise-opinion/dependabot/npm_and_yarn/vite-8.4.2 ([c8774cac29052f8357b0b6ba3e47ab541c659e78](https://github.com/inqwise-opinion/opinion-front-ui/commit/c8774cac29052f8357b0b6ba3e47ab541c659e78)) - _Alex Misyuk_
 
