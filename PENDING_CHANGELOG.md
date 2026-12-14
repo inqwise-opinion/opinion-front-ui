@@ -4,7 +4,7 @@ This file accumulates changes that will be included in the next release.
 It is automatically maintained by the Changeset Accumulator workflow.
 
 ## 📊 Summary
-- **Total Commits**: 383
+- **Total Commits**: 385
 - **Last Updated**: 2026-12-14 by alex-inqwise
 - **Next Release**: TBD
 
@@ -2737,4 +2737,14 @@ It is automatically maintained by the Changeset Accumulator workflow.
 
 - deps(deps-dev): bump oxlint from 1.96.0 to 1.97.0 ([4ecdc665c0eebbaa50d9ee58e52dac8955a3a58d](https://github.com/inqwise-opinion/opinion-front-ui/commit/4ecdc665c0eebbaa50d9ee58e52dac8955a3a58d)) - _dependabot[bot]_
 - Merge pull request #313 from inqwise-opinion/dependabot/npm_and_yarn/oxlint-1.97.0 ([954cee21f8d360d7f1433bc4b729babc1b528364](https://github.com/inqwise-opinion/opinion-front-ui/commit/954cee21f8d360d7f1433bc4b729babc1b528364)) - _Alex Misyuk_
+
+
+---
+**Push on 2026-12-14 by alex-inqwise**
+
+
+### 📦 Changes
+
+- deps(deps-dev): bump @types/node from 26.6.11 to 26.6.12 ([b25528e443e4fd9e05ad305811a29eeb03d8bf4e](https://github.com/inqwise-opinion/opinion-front-ui/commit/b25528e443e4fd9e05ad305811a29eeb03d8bf4e)) - _dependabot[bot]_
+- Merge pull request #309 from inqwise-opinion/dependabot/npm_and_yarn/types/node-26.6.12 ([d018986f09e14f890c0c16028982802cff8bbcae](https://github.com/inqwise-opinion/opinion-front-ui/commit/d018986f09e14f890c0c16028982802cff8bbcae)) - _Alex Misyuk_
 
