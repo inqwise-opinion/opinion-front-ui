@@ -4,8 +4,8 @@ This file accumulates changes that will be included in the next release.
 It is automatically maintained by the Changeset Accumulator workflow.
 
 ## 📊 Summary
-- **Total Commits**: 385
-- **Last Updated**: 2026-12-14 by alex-inqwise
+- **Total Commits**: 386
+- **Last Updated**: 2026-12-14 by glassfox
 - **Next Release**: TBD
 
 ---
@@ -2747,4 +2747,13 @@ It is automatically maintained by the Changeset Accumulator workflow.
 
 - deps(deps-dev): bump @types/node from 26.6.11 to 26.6.12 ([b25528e443e4fd9e05ad305811a29eeb03d8bf4e](https://github.com/inqwise-opinion/opinion-front-ui/commit/b25528e443e4fd9e05ad305811a29eeb03d8bf4e)) - _dependabot[bot]_
 - Merge pull request #309 from inqwise-opinion/dependabot/npm_and_yarn/types/node-26.6.12 ([d018986f09e14f890c0c16028982802cff8bbcae](https://github.com/inqwise-opinion/opinion-front-ui/commit/d018986f09e14f890c0c16028982802cff8bbcae)) - _Alex Misyuk_
+
+
+---
+**Push on 2026-12-14 by glassfox**
+
+
+### 📦 Changes
+
+- deps(deps-dev): bump sass from 1.108.2 to 1.109.0 (#310) ([2d90d600839f19279d0428dc2afab37f2492eea9](https://github.com/inqwise-opinion/opinion-front-ui/commit/2d90d600839f19279d0428dc2afab37f2492eea9)) - _dependabot[bot]_
 
