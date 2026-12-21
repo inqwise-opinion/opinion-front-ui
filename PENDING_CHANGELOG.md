@@ -4,8 +4,8 @@ This file accumulates changes that will be included in the next release.
 It is automatically maintained by the Changeset Accumulator workflow.
 
 ## 📊 Summary
-- **Total Commits**: 386
-- **Last Updated**: 2026-12-14 by glassfox
+- **Total Commits**: 388
+- **Last Updated**: 2026-12-21 by alex-inqwise
 - **Next Release**: TBD
 
 ---
@@ -2756,4 +2756,14 @@ It is automatically maintained by the Changeset Accumulator workflow.
 ### 📦 Changes
 
 - deps(deps-dev): bump sass from 1.108.2 to 1.109.0 (#310) ([2d90d600839f19279d0428dc2afab37f2492eea9](https://github.com/inqwise-opinion/opinion-front-ui/commit/2d90d600839f19279d0428dc2afab37f2492eea9)) - _dependabot[bot]_
+
+
+---
+**Push on 2026-12-21 by alex-inqwise**
+
+
+### 📦 Changes
+
+- deps(deps-dev): bump oxlint from 1.97.0 to 1.98.0 ([2ffff45f3dedffdd331b85d1033a9be22c828922](https://github.com/inqwise-opinion/opinion-front-ui/commit/2ffff45f3dedffdd331b85d1033a9be22c828922)) - _dependabot[bot]_
+- Merge pull request #319 from inqwise-opinion/dependabot/npm_and_yarn/oxlint-1.98.0 ([845149e646a490ed00b03241bcb8e58954233508](https://github.com/inqwise-opinion/opinion-front-ui/commit/845149e646a490ed00b03241bcb8e58954233508)) - _Alex Misyuk_
 
