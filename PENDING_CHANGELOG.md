@@ -4,7 +4,7 @@ This file accumulates changes that will be included in the next release.
 It is automatically maintained by the Changeset Accumulator workflow.
 
 ## 📊 Summary
-- **Total Commits**: 390
+- **Total Commits**: 392
 - **Last Updated**: 2026-12-21 by alex-inqwise
 - **Next Release**: TBD
 
@@ -2776,4 +2776,14 @@ It is automatically maintained by the Changeset Accumulator workflow.
 
 - deps(deps-dev): bump typescript from 7.0.2 to 7.1.2 ([259c0473fc1d63b9015ce21757df8edd50aba32e](https://github.com/inqwise-opinion/opinion-front-ui/commit/259c0473fc1d63b9015ce21757df8edd50aba32e)) - _dependabot[bot]_
 - Merge pull request #318 from inqwise-opinion/dependabot/npm_and_yarn/typescript-7.1.2 ([4de128c393c6ea4535137b7d403b90f48eecfc3c](https://github.com/inqwise-opinion/opinion-front-ui/commit/4de128c393c6ea4535137b7d403b90f48eecfc3c)) - _Alex Misyuk_
+
+
+---
+**Push on 2026-12-21 by alex-inqwise**
+
+
+### 📦 Changes
+
+- deps(deps-dev): bump @swc/core from 1.16.30 to 1.16.31 ([e0cb2f5ea2247a1fae85594bdfc426479c515385](https://github.com/inqwise-opinion/opinion-front-ui/commit/e0cb2f5ea2247a1fae85594bdfc426479c515385)) - _dependabot[bot]_
+- Merge pull request #317 from inqwise-opinion/dependabot/npm_and_yarn/swc/core-1.16.31 ([26f07b13cfc730976afc6451b944964ceba60503](https://github.com/inqwise-opinion/opinion-front-ui/commit/26f07b13cfc730976afc6451b944964ceba60503)) - _Alex Misyuk_
 
