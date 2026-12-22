@@ -4,7 +4,7 @@ This file accumulates changes that will be included in the next release.
 It is automatically maintained by the Changeset Accumulator workflow.
 
 ## 📊 Summary
-- **Total Commits**: 394
+- **Total Commits**: 396
 - **Last Updated**: 2026-12-22 by alex-inqwise
 - **Next Release**: TBD
 
@@ -2796,4 +2796,14 @@ It is automatically maintained by the Changeset Accumulator workflow.
 
 - deps(deps-dev): bump sass from 1.109.0 to 2.1.0 ([e7ec496bc8eedcdca6f1e39e5aea85f6052a4772](https://github.com/inqwise-opinion/opinion-front-ui/commit/e7ec496bc8eedcdca6f1e39e5aea85f6052a4772)) - _dependabot[bot]_
 - Merge pull request #316 from inqwise-opinion/dependabot/npm_and_yarn/sass-2.1.0 ([7a45e12aaafcadcc1d9d633633bcff03ae8d7a6f](https://github.com/inqwise-opinion/opinion-front-ui/commit/7a45e12aaafcadcc1d9d633633bcff03ae8d7a6f)) - _Alex Misyuk_
+
+
+---
+**Push on 2026-12-22 by alex-inqwise**
+
+
+### 📦 Changes
+
+- deps(deps-dev): bump @types/react from 19.3.3 to 19.3.4 ([039fac7ada275ab921412d0b68cda24a49fe423f](https://github.com/inqwise-opinion/opinion-front-ui/commit/039fac7ada275ab921412d0b68cda24a49fe423f)) - _dependabot[bot]_
+- Merge pull request #315 from inqwise-opinion/dependabot/npm_and_yarn/types/react-19.3.4 ([89bfc9a3965b26b4885b619d116349a76e143651](https://github.com/inqwise-opinion/opinion-front-ui/commit/89bfc9a3965b26b4885b619d116349a76e143651)) - _Alex Misyuk_
 
