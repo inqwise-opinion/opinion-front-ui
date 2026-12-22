@@ -4,8 +4,8 @@ This file accumulates changes that will be included in the next release.
 It is automatically maintained by the Changeset Accumulator workflow.
 
 ## 📊 Summary
-- **Total Commits**: 392
-- **Last Updated**: 2026-12-21 by alex-inqwise
+- **Total Commits**: 394
+- **Last Updated**: 2026-12-22 by alex-inqwise
 - **Next Release**: TBD
 
 ---
@@ -2786,4 +2786,14 @@ It is automatically maintained by the Changeset Accumulator workflow.
 
 - deps(deps-dev): bump @swc/core from 1.16.30 to 1.16.31 ([e0cb2f5ea2247a1fae85594bdfc426479c515385](https://github.com/inqwise-opinion/opinion-front-ui/commit/e0cb2f5ea2247a1fae85594bdfc426479c515385)) - _dependabot[bot]_
 - Merge pull request #317 from inqwise-opinion/dependabot/npm_and_yarn/swc/core-1.16.31 ([26f07b13cfc730976afc6451b944964ceba60503](https://github.com/inqwise-opinion/opinion-front-ui/commit/26f07b13cfc730976afc6451b944964ceba60503)) - _Alex Misyuk_
+
+
+---
+**Push on 2026-12-22 by alex-inqwise**
+
+
+### 📦 Changes
+
+- deps(deps-dev): bump sass from 1.109.0 to 2.1.0 ([e7ec496bc8eedcdca6f1e39e5aea85f6052a4772](https://github.com/inqwise-opinion/opinion-front-ui/commit/e7ec496bc8eedcdca6f1e39e5aea85f6052a4772)) - _dependabot[bot]_
+- Merge pull request #316 from inqwise-opinion/dependabot/npm_and_yarn/sass-2.1.0 ([7a45e12aaafcadcc1d9d633633bcff03ae8d7a6f](https://github.com/inqwise-opinion/opinion-front-ui/commit/7a45e12aaafcadcc1d9d633633bcff03ae8d7a6f)) - _Alex Misyuk_
 
