@@ -4,7 +4,7 @@ This file accumulates changes that will be included in the next release.
 It is automatically maintained by the Changeset Accumulator workflow.
 
 ## 📊 Summary
-- **Total Commits**: 402
+- **Total Commits**: 404
 - **Last Updated**: 2026-12-28 by alex-inqwise
 - **Next Release**: TBD
 
@@ -2836,4 +2836,14 @@ It is automatically maintained by the Changeset Accumulator workflow.
 
 - deps(deps): bump axios from 1.22.0 to 1.23.0 ([5ae4abc64a88bcdca43f6cd026f00bea03617364](https://github.com/inqwise-opinion/opinion-front-ui/commit/5ae4abc64a88bcdca43f6cd026f00bea03617364)) - _dependabot[bot]_
 - Merge pull request #321 from inqwise-opinion/dependabot/npm_and_yarn/axios-1.23.0 ([ef3eddd8eef8e8c09fb70b9f1319367653427ba4](https://github.com/inqwise-opinion/opinion-front-ui/commit/ef3eddd8eef8e8c09fb70b9f1319367653427ba4)) - _Alex Misyuk_
+
+
+---
+**Push on 2026-12-28 by alex-inqwise**
+
+
+### 📦 Changes
+
+- deps(deps-dev): bump @swc/core from 1.16.31 to 1.16.32 ([f7ae2b35a009f07886ff7dcc6abc350e37e8ce76](https://github.com/inqwise-opinion/opinion-front-ui/commit/f7ae2b35a009f07886ff7dcc6abc350e37e8ce76)) - _dependabot[bot]_
+- Merge pull request #323 from inqwise-opinion/dependabot/npm_and_yarn/swc/core-1.16.32 ([59a36b046bc9e32ae3e455c1f3e3f49d2537f113](https://github.com/inqwise-opinion/opinion-front-ui/commit/59a36b046bc9e32ae3e455c1f3e3f49d2537f113)) - _Alex Misyuk_
 
