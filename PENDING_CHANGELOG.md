@@ -4,8 +4,8 @@ This file accumulates changes that will be included in the next release.
 It is automatically maintained by the Changeset Accumulator workflow.
 
 ## 📊 Summary
-- **Total Commits**: 406
-- **Last Updated**: 2026-12-28 by alex-inqwise
+- **Total Commits**: 407
+- **Last Updated**: 2027-01-01 by glassfox
 - **Next Release**: TBD
 
 ---
@@ -2856,4 +2856,13 @@ It is automatically maintained by the Changeset Accumulator workflow.
 
 - deps(deps-dev): bump vite from 8.4.4 to 8.4.6 ([2b3e12d685aeda5d390f406d98e8d82750f01d9b](https://github.com/inqwise-opinion/opinion-front-ui/commit/2b3e12d685aeda5d390f406d98e8d82750f01d9b)) - _dependabot[bot]_
 - Merge pull request #324 from inqwise-opinion/dependabot/npm_and_yarn/vite-8.4.6 ([556ab7042668efdcc3d14732c61ec2f43fc02d7e](https://github.com/inqwise-opinion/opinion-front-ui/commit/556ab7042668efdcc3d14732c61ec2f43fc02d7e)) - _Alex Misyuk_
+
+
+---
+**Push on 2027-01-01 by glassfox**
+
+
+### 🐛 Bug Fixes
+
+- fix(deps): restore Sass 1 compatibility with Vite ([0be895b10e402bb2695b3e09f183b8850f501f2e](https://github.com/inqwise-opinion/opinion-front-ui/commit/0be895b10e402bb2695b3e09f183b8850f501f2e)) - _alex misyuk_
 
