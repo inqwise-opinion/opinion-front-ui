@@ -4,7 +4,7 @@ This file accumulates changes that will be included in the next release.
 It is automatically maintained by the Changeset Accumulator workflow.
 
 ## 📊 Summary
-- **Total Commits**: 407
+- **Total Commits**: 408
 - **Last Updated**: 2027-01-01 by glassfox
 - **Next Release**: TBD
 
@@ -2865,4 +2865,13 @@ It is automatically maintained by the Changeset Accumulator workflow.
 ### 🐛 Bug Fixes
 
 - fix(deps): restore Sass 1 compatibility with Vite ([0be895b10e402bb2695b3e09f183b8850f501f2e](https://github.com/inqwise-opinion/opinion-front-ui/commit/0be895b10e402bb2695b3e09f183b8850f501f2e)) - _alex misyuk_
+
+
+---
+**Push on 2027-01-01 by glassfox**
+
+
+### 🔧 Maintenance
+
+- chore(deps): ignore Sass 2 in Dependabot ([f9f4f2e80715b2f0121216083d3e2081c04bb1e4](https://github.com/inqwise-opinion/opinion-front-ui/commit/f9f4f2e80715b2f0121216083d3e2081c04bb1e4)) - _alex misyuk_
 
