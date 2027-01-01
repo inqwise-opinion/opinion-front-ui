@@ -15,6 +15,10 @@ updates:
     commit-message:
       prefix: "deps"
       include: "scope"
+    ignore:
+      # Remove this rule once Vite's Sass peer dependency supports 2.x.
+      - dependency-name: "sass"
+        versions: ["^2.0.0"]
 
   # Enable version updates for GitHub Actions
   - package-ecosystem: "github-actions"
